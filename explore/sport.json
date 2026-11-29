@@ -1,57 +1,9 @@
 {
-  "generated": "2026-11-23",
-  "window": "2026-11-23 to 2027-01-17",
+  "generated": "2026-11-30",
+  "window": "2026-11-30 to 2027-01-25",
   "timezone": "AEST (Brisbane)",
   "note": "Refresh weekly by hand. Hide events whose date has passed.",
   "events": [
-    {
-      "date": "2026-11-24",
-      "time": "6:15pm",
-      "sport": "Cricket (T20 International)",
-      "event": "Australia v England",
-      "venue": "People First Stadium (Carrara)",
-      "suburb": "Carrara, Gold Coast",
-      "cost": "Paid tickets",
-      "url": "https://peoplefirststadium.com.au/events/australia-v-england-t20is-2026---men",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=People+First+Stadium+%28Carrara%29%2C+Carrara%2C+Gold+Coast%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-11-27",
-      "time": "6:15pm",
-      "sport": "Cricket (T20 International)",
-      "event": "Australia v England",
-      "venue": "The Gabba",
-      "suburb": "Woolloongabba",
-      "cost": "Paid tickets",
-      "url": "https://thegabba.com.au/whats-on",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=The+Gabba%2C+Woolloongabba%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-11-28",
-      "time": "See website for race times",
-      "sport": "Horse racing",
-      "event": "Tattersall's Recognition Stakes Day",
-      "venue": "Doomben Racecourse",
-      "suburb": "Ascot",
-      "cost": "Paid tickets",
-      "url": "https://www.brc.com.au/calendar/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Doomben+Racecourse%2C+Ascot%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-11-29",
-      "time": "See website for race times",
-      "sport": "Horse racing",
-      "event": "National Thoroughbred Week",
-      "venue": "Eagle Farm Racecourse",
-      "suburb": "Ascot",
-      "cost": "Paid tickets",
-      "url": "https://www.brc.com.au/calendar/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Eagle+Farm+Racecourse%2C+Ascot%2C+QLD",
-      "verified": true
-    },
     {
       "date": "2026-12-03",
       "time": "7:00pm",
@@ -354,7 +306,7 @@
     },
     {
       "date": "2027-01-17",
-      "time": "6:10pm",
+      "time": "6:15pm",
       "sport": "Cricket (BBL)",
       "event": "Brisbane Heat v Sydney Thunder (Road Safety Cup, last regular season game)",
       "venue": "The Gabba",
@@ -362,6 +314,30 @@
       "cost": "Paid tickets",
       "url": "https://www.brisbaneheat.com.au/news/4563118/heats-hot-gabba-ticket",
       "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=The+Gabba%2C+Woolloongabba%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-01-23",
+      "time": "4:00pm",
+      "sport": "Football (A-League Men)",
+      "event": "Brisbane Roar v Wellington Phoenix",
+      "venue": "Kayo Stadium",
+      "suburb": "Redcliffe",
+      "cost": "Paid tickets",
+      "url": "https://brisbaneroar.com.au/news/brisbane-roar-2026-27-isuzu-ute-a-league-men-draw-confirmed/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Kayo+Stadium%2C+Redcliffe%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-01-23",
+      "time": "6:30pm",
+      "sport": "Basketball (NBL)",
+      "event": "Brisbane Bullets v Melbourne United",
+      "venue": "Brisbane Entertainment Centre",
+      "suburb": "Boondall",
+      "cost": "Paid tickets",
+      "url": "https://www.brisent.com.au/events/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Brisbane+Entertainment+Centre%2C+Boondall%2C+QLD",
       "verified": true
     }
   ]
