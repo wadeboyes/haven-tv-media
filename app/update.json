@@ -18,5 +18,8 @@
     "room-7": "test",
     "studio": "test",
     "room-2": "approved"
+  },
+  "pinReset": {
+    "room-2": "2026-12-05T01:53"
   }
 }
