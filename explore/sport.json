@@ -1,45 +1,9 @@
 {
-  "generated": "2026-11-30",
-  "window": "2026-11-30 to 2027-01-25",
+  "generated": "2026-12-07",
+  "window": "2026-12-07 to 2027-01-25",
   "timezone": "AEST (Brisbane)",
   "note": "Refresh weekly by hand. Hide events whose date has passed.",
   "events": [
-    {
-      "date": "2026-12-03",
-      "time": "7:00pm",
-      "sport": "Basketball (NBL)",
-      "event": "Brisbane Bullets v Perth Wildcats",
-      "venue": "Brisbane Entertainment Centre",
-      "suburb": "Boondall",
-      "cost": "Paid tickets",
-      "url": "https://www.brisbanebullets.com.au/schedule",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Brisbane+Entertainment+Centre%2C+Boondall%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-12-05",
-      "time": "See website for race times",
-      "sport": "Horse racing",
-      "event": "Century Pools Country Finals Day",
-      "venue": "Doomben Racecourse",
-      "suburb": "Ascot",
-      "cost": "Paid tickets",
-      "url": "https://www.brc.com.au/calendar/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Doomben+Racecourse%2C+Ascot%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-12-05",
-      "time": "Semi-finals from 10:00am, grand finals Sun 6 Dec from 10:30am",
-      "sport": "Hockey (Hockey One)",
-      "event": "Hockey One Finals Series, men's and women's semi-finals and grand finals (to 6 Dec)",
-      "venue": "Gold Coast Hockey Centre",
-      "suburb": "Labrador, Gold Coast",
-      "cost": "See website",
-      "url": "https://hockeyone.com.au/news/one-active-hockey-one-confirms-2026-finals-series-schedule/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Gold+Coast+Hockey+Centre%2C+Labrador%2C+Gold+Coast%2C+QLD",
-      "verified": true
-    },
     {
       "date": "2026-12-11",
       "time": "See website for race times",
