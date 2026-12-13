@@ -1,45 +1,9 @@
 {
-  "generated": "2026-12-07",
-  "window": "2026-12-07 to 2027-01-25",
+  "generated": "2026-12-14",
+  "window": "2026-12-14 to 2027-02-08",
   "timezone": "AEST (Brisbane)",
   "note": "Refresh weekly by hand. Hide events whose date has passed.",
   "events": [
-    {
-      "date": "2026-12-11",
-      "time": "See website for race times",
-      "sport": "Horse racing",
-      "event": "Christmas Party Raceday",
-      "venue": "Doomben Racecourse",
-      "suburb": "Ascot",
-      "cost": "Paid tickets",
-      "url": "https://www.brc.com.au/calendar/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Doomben+Racecourse%2C+Ascot%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-12-12",
-      "time": "See website for race times",
-      "sport": "Horse racing",
-      "event": "Ladbrokes Gateway Day",
-      "venue": "Eagle Farm Racecourse",
-      "suburb": "Ascot",
-      "cost": "Paid tickets",
-      "url": "https://www.brc.com.au/calendar/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Eagle+Farm+Racecourse%2C+Ascot%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-12-13",
-      "time": "Gates 7:30am, first fight 8:30am, main fight about 1:30pm",
-      "sport": "Boxing",
-      "event": "Tszyu v Lara, WBA middleweight world title fight",
-      "venue": "Cbus Super Stadium",
-      "suburb": "Robina, Gold Coast",
-      "cost": "Paid tickets",
-      "url": "https://cbussuperstadium.com.au/events/wba-middleweight-world-title-fight--tszyu-vs-lara-1",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Cbus+Super+Stadium%2C+Robina%2C+Gold+Coast%2C+QLD",
-      "verified": true
-    },
     {
       "date": "2026-12-15",
       "time": "6:15pm",
@@ -132,7 +96,7 @@
       "venue": "Brisbane Entertainment Centre",
       "suburb": "Boondall",
       "cost": "Paid tickets",
-      "url": "https://www.nbl.com.au/club-schedule/bri",
+      "url": "https://www.brisent.com.au/events/",
       "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Brisbane+Entertainment+Centre%2C+Boondall%2C+QLD",
       "verified": true
     },
@@ -192,7 +156,7 @@
       "venue": "Brisbane Entertainment Centre",
       "suburb": "Boondall",
       "cost": "Paid tickets",
-      "url": "https://www.nbl.com.au/club-schedule/bri",
+      "url": "https://www.brisent.com.au/events/",
       "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Brisbane+Entertainment+Centre%2C+Boondall%2C+QLD",
       "verified": true
     },
@@ -302,6 +266,54 @@
       "cost": "Paid tickets",
       "url": "https://www.brisent.com.au/events/",
       "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Brisbane+Entertainment+Centre%2C+Boondall%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-01-28",
+      "time": "6:30pm",
+      "sport": "Basketball (NBL)",
+      "event": "Brisbane Bullets v South East Melbourne Phoenix",
+      "venue": "Brisbane Entertainment Centre",
+      "suburb": "Boondall",
+      "cost": "Paid tickets",
+      "url": "https://www.brisent.com.au/events/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Brisbane+Entertainment+Centre%2C+Boondall%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-06",
+      "time": "4:30pm",
+      "sport": "Basketball (NBL)",
+      "event": "Brisbane Bullets v Adelaide 36ers",
+      "venue": "Brisbane Entertainment Centre",
+      "suburb": "Boondall",
+      "cost": "Paid tickets",
+      "url": "https://www.brisent.com.au/events/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Brisbane+Entertainment+Centre%2C+Boondall%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-06",
+      "time": "5:00pm",
+      "sport": "Football (A-League Women)",
+      "event": "Brisbane Roar v Canberra United",
+      "venue": "Spencer Park",
+      "suburb": "Newmarket",
+      "cost": "Paid tickets",
+      "url": "https://brisbaneroar.com.au/news/brisbane-roar-2026-27-ninja-a-league-women-draw-confirmed/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Spencer+Park%2C+Newmarket%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-07",
+      "time": "5:00pm",
+      "sport": "Football (A-League Men)",
+      "event": "Brisbane Roar v Central Coast Mariners",
+      "venue": "Kayo Stadium",
+      "suburb": "Redcliffe",
+      "cost": "Paid tickets",
+      "url": "https://brisbaneroar.com.au/news/brisbane-roar-2026-27-isuzu-ute-a-league-men-draw-confirmed/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Kayo+Stadium%2C+Redcliffe%2C+QLD",
       "verified": true
     }
   ]
