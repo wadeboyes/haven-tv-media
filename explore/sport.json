@@ -1,45 +1,9 @@
 {
-  "generated": "2026-12-14",
-  "window": "2026-12-14 to 2027-02-08",
+  "generated": "2026-12-21",
+  "window": "2026-12-21 to 2027-02-15",
   "timezone": "AEST (Brisbane)",
   "note": "Refresh weekly by hand. Hide events whose date has passed.",
   "events": [
-    {
-      "date": "2026-12-15",
-      "time": "6:15pm",
-      "sport": "Cricket (BBL)",
-      "event": "Brisbane Heat v Sydney Sixers (season opener in Brisbane)",
-      "venue": "The Gabba",
-      "suburb": "Woolloongabba",
-      "cost": "Paid tickets",
-      "url": "https://thegabba.com.au/whats-on",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=The+Gabba%2C+Woolloongabba%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-12-19",
-      "time": "4:00pm",
-      "sport": "Football (A-League Men)",
-      "event": "Brisbane Roar v Western Sydney Wanderers",
-      "venue": "Kayo Stadium",
-      "suburb": "Redcliffe",
-      "cost": "Paid tickets",
-      "url": "https://brisbaneroar.com.au/news/brisbane-roar-2026-27-isuzu-ute-a-league-men-draw-confirmed/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Kayo+Stadium%2C+Redcliffe%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-12-19",
-      "time": "See website for race times",
-      "sport": "Horse racing",
-      "event": "Cricks Highway Grand Prix Day",
-      "venue": "Eagle Farm Racecourse",
-      "suburb": "Ascot",
-      "cost": "Paid tickets",
-      "url": "https://www.brc.com.au/calendar/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Eagle+Farm+Racecourse%2C+Ascot%2C+QLD",
-      "verified": true
-    },
     {
       "date": "2026-12-26",
       "time": "See website for race times",
@@ -314,6 +278,66 @@
       "cost": "Paid tickets",
       "url": "https://brisbaneroar.com.au/news/brisbane-roar-2026-27-isuzu-ute-a-league-men-draw-confirmed/",
       "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Kayo+Stadium%2C+Redcliffe%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-08",
+      "time": "2:00pm start each day (to 11 Feb)",
+      "sport": "Cricket (Sheffield Shield)",
+      "event": "Queensland Bulls v Western Australia (4 day match, 8 to 11 Feb)",
+      "venue": "The Gabba",
+      "suburb": "Woolloongabba",
+      "cost": "See website",
+      "url": "https://thegabba.com.au/whats-on",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=The+Gabba%2C+Woolloongabba%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-12",
+      "time": "See website for session times (to 14 Feb)",
+      "sport": "Surfing",
+      "event": "World Club Championship (boardriders clubs from around the world, 12 to 14 Feb)",
+      "venue": "Snapper Rocks",
+      "suburb": "Coolangatta, Gold Coast",
+      "cost": "See website",
+      "url": "https://worldclubchampionship.com.au/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Snapper+Rocks%2C+Coolangatta%2C+Gold+Coast%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-13",
+      "time": "5:00pm",
+      "sport": "Rugby league (NRL Pre-Season Challenge)",
+      "event": "Brisbane Broncos v Bulldogs (NRL pre-season trial)",
+      "venue": "Kayo Stadium",
+      "suburb": "Redcliffe",
+      "cost": "See website",
+      "url": "https://www.nrl.com/news/2026/11/20/2027-draw-debrief-pre-season-challenge-schedule-revealed/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Kayo+Stadium%2C+Redcliffe%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-13",
+      "time": "7:00pm",
+      "sport": "Rugby league (NRL Pre-Season Challenge)",
+      "event": "Dolphins v Cowboys (NRL pre-season trial)",
+      "venue": "Kayo Stadium",
+      "suburb": "Redcliffe",
+      "cost": "See website",
+      "url": "https://www.nrl.com/news/2026/11/20/2027-draw-debrief-pre-season-challenge-schedule-revealed/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Kayo+Stadium%2C+Redcliffe%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-13",
+      "time": "From 10:00am on 13 Feb, six match days (to 21 Feb)",
+      "sport": "Hockey (FIH Pro League)",
+      "event": "FIH Pro League Gold Coast, Kookaburras and Hockeyroos v Belgium, China, France and Netherlands (13 to 21 Feb)",
+      "venue": "Gold Coast Hockey Centre",
+      "suburb": "Labrador, Gold Coast",
+      "cost": "Paid tickets",
+      "url": "https://www.hockeyqld.com.au/hqevents/fih-pro-league-gold-coast-2027",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Gold+Coast+Hockey+Centre%2C+Labrador%2C+Gold+Coast%2C+QLD",
       "verified": true
     }
   ]
