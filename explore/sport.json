@@ -1,33 +1,9 @@
 {
-  "generated": "2026-12-21",
-  "window": "2026-12-21 to 2027-02-15",
+  "generated": "2026-12-28",
+  "window": "2026-12-28 to 2027-02-22",
   "timezone": "AEST (Brisbane)",
   "note": "Refresh weekly by hand. Hide events whose date has passed.",
   "events": [
-    {
-      "date": "2026-12-26",
-      "time": "See website for race times",
-      "sport": "Horse racing",
-      "event": "Seven Members Mile Day (Boxing Day)",
-      "venue": "Eagle Farm Racecourse",
-      "suburb": "Ascot",
-      "cost": "Paid tickets",
-      "url": "https://www.brc.com.au/calendar/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Eagle+Farm+Racecourse%2C+Ascot%2C+QLD",
-      "verified": true
-    },
-    {
-      "date": "2026-12-27",
-      "time": "4:00pm",
-      "sport": "Basketball (NBL)",
-      "event": "Brisbane Bullets v Cairns Taipans",
-      "venue": "Brisbane Entertainment Centre",
-      "suburb": "Boondall",
-      "cost": "Paid tickets",
-      "url": "https://www.brisent.com.au/brisbane-bullets-v-cairns-taipans-2-2026/",
-      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Brisbane+Entertainment+Centre%2C+Boondall%2C+QLD",
-      "verified": true
-    },
     {
       "date": "2026-12-28",
       "time": "6:15pm",
@@ -338,6 +314,54 @@
       "cost": "Paid tickets",
       "url": "https://www.hockeyqld.com.au/hqevents/fih-pro-league-gold-coast-2027",
       "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Gold+Coast+Hockey+Centre%2C+Labrador%2C+Gold+Coast%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-17",
+      "time": "See website for session times (to 21 Feb)",
+      "sport": "Surfing",
+      "event": "Gold Coast Open (WSL Qualifying Series, 17 to 21 Feb)",
+      "venue": "Burleigh Heads",
+      "suburb": "Burleigh Heads, Gold Coast",
+      "cost": "See website",
+      "url": "https://www.worldsurfleague.com/posts/564230/2027-gold-coast-open-to-mark-50-years-of-head-to-head-surfing",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Burleigh+Heads%2C+Gold+Coast%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-19",
+      "time": "7:00pm",
+      "sport": "Football (A-League Men)",
+      "event": "Brisbane Roar v Macarthur FC",
+      "venue": "Suncorp Stadium",
+      "suburb": "Milton",
+      "cost": "Paid tickets",
+      "url": "https://brisbaneroar.com.au/news/brisbane-roar-2026-27-isuzu-ute-a-league-men-draw-confirmed/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Suncorp+Stadium%2C+Milton%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-20",
+      "time": "5:00pm",
+      "sport": "Football (A-League Women)",
+      "event": "Brisbane Roar v Western Sydney Wanderers",
+      "venue": "Spencer Park",
+      "suburb": "Newmarket",
+      "cost": "Paid tickets",
+      "url": "https://brisbaneroar.com.au/news/brisbane-roar-2026-27-ninja-a-league-women-draw-confirmed/",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Spencer+Park%2C+Newmarket%2C+QLD",
+      "verified": true
+    },
+    {
+      "date": "2027-02-21",
+      "time": "3:05pm",
+      "sport": "Rugby union (Super Rugby Pacific)",
+      "event": "Queensland Reds v Chiefs",
+      "venue": "Suncorp Stadium",
+      "suburb": "Milton",
+      "cost": "See website",
+      "url": "https://suncorpstadium.com.au/whats-on",
+      "directions": "https://www.google.com/maps/dir/?api=1&origin=-27.48569,153.05724&destination=Suncorp+Stadium%2C+Milton%2C+QLD",
       "verified": true
     }
   ]
